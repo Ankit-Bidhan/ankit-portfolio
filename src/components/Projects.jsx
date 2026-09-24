@@ -1,0 +1,110 @@
+function Projects() {
+    const projects = [
+        {
+            title: "Campus Connect",
+            subtitle: "Student Academic Portal",
+            description:
+                "A centralized student portal for SIET Nilokheri providing access to previous-year question papers, attendance, timetable, complaints, notifications, and academic information.",
+            features: [
+                "Complaint Management",
+                "Attendance Tracking",
+                "PYQ Repository",
+                "Notifications",
+                "Student / Teacher / Admin Modules",
+            ],
+            tech: [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Firebase",
+                "Firestore",
+                "Cloudinary",
+            ],
+            github: "https://github.com/Ankit-Bidhan/smart-campus-connect",
+            demo: "https://campus-connect-siet-nilokheri.netlify.app/",
+        },
+
+        {
+            title: "Travel Ease",
+            subtitle: "Smart India Hackathon Project",
+            description:
+                "A travel-assistance web platform designed to help users explore destinations, travel guides, vendors, and lesser-known attractions.",
+            features: [
+                "Destination Exploration",
+                "AI Travel Assistance",
+                "Hidden Gem Discovery",
+                "Travel Guides",
+                "User Profiles",
+                "Admin Management",
+            ],
+            tech: ["React", "Vite", "JavaScript"],
+            github: "https://github.com/Ankit-Bidhan/smart-india-hackathon-project",
+            demo: "https://travel-ease2026.netlify.app/",
+        },
+    ];
+
+    return (
+        <section id="projects" className="projects-section">
+            <div className="section-container">
+                <p className="section-tag">MY WORK</p>
+
+                <h2 className="section-title">
+                    Projects I've <span>built.</span>
+                </h2>
+
+                <div className="projects-grid">
+                    {projects.map((project) => (
+                        <article className="project-card" key={project.title}>
+                            <div className="project-header">
+                                <div>
+                                    <p className="project-subtitle">{project.subtitle}</p>
+                                    <h3>{project.title}</h3>
+                                </div>
+
+                                <div className="project-links">
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="github-btn"
+                                    >
+                                        GitHub ↗
+                                    </a>
+
+                                    {project.demo && !project.demo.startsWith("YOUR_") && (
+                                        <a
+                                            href={project.demo}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="github-btn demo-btn"
+                                        >
+                                            Live Demo ↗
+                                        </a>
+                                    )}
+                                </div>
+                            </div>
+
+                            <p className="project-description">
+                                {project.description}
+                            </p>
+
+                            <div className="project-features">
+                                {project.features.map((feature) => (
+                                    <span key={feature}>{feature}</span>
+                                ))}
+                            </div>
+
+                            <div className="tech-stack">
+                                {project.tech.map((technology) => (
+                                    <span key={technology}>{technology}</span>
+                                ))}
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </div>
+        </section>
+    );
+}
+
+export default Projects;
