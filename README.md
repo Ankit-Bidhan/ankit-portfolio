@@ -1,16 +1,74 @@
-# React + Vite
+# Ankit Bidhan — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio showcasing my projects, technical skills, and journey as a Computer Engineering undergraduate at **SIET Nilokheri**.
 
-Currently, two official plugins are available:
+## Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit my portfolio](https://github.com/Ankit-Bidhan)
 
-## React Compiler
+## Featured Projects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Campus Connect
+An academic resource platform for SIET Nilokheri where students can discover previous-year question papers and syllabus resources, preview PDFs, and contribute study material through a moderated workflow.
 
-## Expanding the ESLint configuration
+- Searchable PYQ repository with branch, semester, and year filters
+- PDF preview and downloads
+- Contributor applications, dashboard, and admin moderation
+- **Tech:** HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore, Cloudinary
+- [Source code](https://github.com/Ankit-Bidhan/sietCampus) · [Live demo](https://campus-connect-siet-nilokheri.netlify.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Travel Ease
+A team-built smart tourism platform developed for the Smart India Hackathon, combining destination discovery, budget- and time-aware trip planning, community-submitted hidden gems, and AI travel assistance.
+
+- Gemini-powered travel guide with Hindi voice narration
+- Community crowd reports with a two-hour freshness window
+- Nearby places discovery and local guide applications
+- **Tech:** React, Vite, React Router, Firebase, Google Gemini API, ElevenLabs, Cloudinary, OpenStreetMap Overpass API, Netlify Functions
+- [Source code](https://github.com/Ankit-Bidhan/smart-india-hackathon-project) · [Live demo](https://travel-ease2026.netlify.app/)
+
+## Tech Stack
+
+- **Languages:** C, C++, Python; Java (learning)
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend & APIs:** Firebase Authentication, Cloud Firestore, Cloudinary, Google Gemini API, Open-Meteo API
+- **Tools:** Git, GitHub, VS Code, Vite
+
+## Run Locally
+
+Make sure Node.js and npm are installed.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Ankit-Bidhan/ankit-portfolio.git
+   ```
+
+2. Move into the project directory:
+
+   ```bash
+   cd ankit-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Create a production build:
+
+   ```bash
+   npm run build
+   ```
+
+## Contact
+
+- **Email:** [bidhanankit06@gmail.com](mailto:bidhanankit06@gmail.com)
+- **GitHub:** [Ankit-Bidhan](https://github.com/Ankit-Bidhan)
+- **LinkedIn:** [Ankit Bidhan](https://www.linkedin.com/in/ankit-bidhan-a3090631a/)
