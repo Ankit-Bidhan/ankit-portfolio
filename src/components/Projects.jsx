@@ -13,6 +13,7 @@ function Projects() {
                 "Contributor Applications & Dashboard",
                 "Admin Approval & Moderation",
             ],
+            traction: "Google Analytics · 6–12 Dec 2026: 777 views, 155 active users, 3m 36s average engagement",
             tech: [
                 "HTML",
                 "CSS",
@@ -88,6 +89,12 @@ function Projects() {
                             <p className="project-description">
                                 {project.description}
                             </p>
+
+                            {project.traction && (
+                                <div className="project-features">
+                                    <span>{project.traction}</span>
+                                </div>
+                            )}
 
                             <div className="project-features">
                                 {project.features.map((feature) => (
