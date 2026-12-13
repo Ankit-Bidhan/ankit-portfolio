@@ -327,8 +327,16 @@ a {
 
 /* Skills */
 
-.skills-section {
-  background: #0d0d0d;
+.skill-groups {
+  display: grid;
+  gap: 28px;
+}
+
+.skill-group-title {
+  margin: 0 0 14px;
+  color: #aaa;
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .skills-grid {
