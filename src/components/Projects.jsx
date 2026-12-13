@@ -2,25 +2,26 @@ function Projects() {
     const projects = [
         {
             title: "Campus Connect",
-            subtitle: "Student Academic Portal",
+            subtitle: "SIET Nilokheri — Academic Resource Platform",
             description:
-                "A centralized student portal for SIET Nilokheri providing access to previous-year question papers, attendance, timetable, complaints, notifications, and academic information.",
+                "A student-focused academic resource platform for SIET Nilokheri that helps students discover previous-year question papers and syllabus resources, preview PDFs, and contribute study material through a moderated community workflow.",
             features: [
-                "Complaint Management",
-                "Attendance Tracking",
-                "PYQ Repository",
-                "Notifications",
-                "Student / Teacher / Admin Modules",
+                "Searchable PYQ Repository",
+                "Branch, Semester & Year Filters",
+                "In-app PDF Preview & Downloads",
+                "Syllabus Resource Browser",
+                "Contributor Applications & Dashboard",
+                "Admin Approval & Moderation",
             ],
             tech: [
                 "HTML",
                 "CSS",
                 "JavaScript",
-                "Firebase",
-                "Firestore",
+                "Firebase Authentication",
+                "Cloud Firestore",
                 "Cloudinary",
             ],
-            github: "https://github.com/Ankit-Bidhan/smart-campus-connect",
+            github: "https://github.com/Ankit-Bidhan/sietCampus",
             demo: "https://campus-connect-siet-nilokheri.netlify.app/",
         },
 
