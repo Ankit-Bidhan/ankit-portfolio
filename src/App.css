@@ -493,6 +493,12 @@ a {
   background: #0d0d0d;
 }
 
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
 .achievement-card {
   display: flex;
   gap: 25px;
@@ -504,6 +510,7 @@ a {
 }
 
 .achievement-icon {
+  flex-shrink: 0;
   min-width: 65px;
   height: 65px;
   display: flex;
@@ -531,6 +538,21 @@ a {
 .achievement-card p {
   color: #999;
   line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-card {
+    padding: 24px;
+    gap: 18px;
+  }
+
+  .achievement-card h3 {
+    font-size: 21px;
+  }
 }
 
 /* Contact */
