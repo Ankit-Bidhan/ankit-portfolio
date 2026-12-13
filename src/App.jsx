@@ -26,6 +26,7 @@ function App() {
             <p className="hero-description">
               I build web applications, solve programming problems, and
               explore new technologies to turn ideas into useful products.
+              Also able to work through AI models to enhance productivity
             </p>
 
             <div className="hero-buttons">
